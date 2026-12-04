@@ -16,7 +16,7 @@ proxy_host = "127.0.0.1"
 proxy_port = 10808
 
 # --- دیتابیس (با Volume ماندگار) ---
-db_name = "/data/shop.db"
+db_name = "shop.db"
 
 # --- زرین‌پال ---
 zarinpal_sandbox = True
